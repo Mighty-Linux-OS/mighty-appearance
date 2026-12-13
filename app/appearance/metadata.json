@@ -1,0 +1,7 @@
+{
+  "uuid": "mighty-appearance@mighty.local",
+  "name": "Mighty Appearance",
+  "description": "Follow the GNOME light/dark preference in standard GTK3 themes without a background process.",
+  "shell-version": ["48"],
+  "version": 2
+}
